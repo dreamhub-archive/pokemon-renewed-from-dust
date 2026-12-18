@@ -1,0 +1,8 @@
+macro
+	F return "FontColor"
+	Space return "World_Say"
+	O return "OOC"
+	S return "Say"
+	N return "NameColor"
+	E return "Emote"
+	Shift return "World_Emote"
