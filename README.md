@@ -20,7 +20,7 @@ Its oddest corner is a dedicated Mewtwo cloning module, and a cloning convention
 | **Contents** | 65 source files · 6 maps · 388 icon sheets · 10 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/pokemon-renewed-from-dust
+https://atomixentertainment.org/pokemon-renewed-from-dust
 
 > **2 chat log files held back.** This project was archived with
 > its server's own player conversation logs. Those are other people's
